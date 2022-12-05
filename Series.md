@@ -16,3 +16,5 @@ To list all TCP and UDP connections on a Windows machine, you can use the netsta
 
 * **`netstat -anp TCP`**
 * **`netstat -anp UDP`**
+
+### How to list active TCP and UDP connections, including the local and remote IP addresses, the local and remote ports, and the state of the connection?
