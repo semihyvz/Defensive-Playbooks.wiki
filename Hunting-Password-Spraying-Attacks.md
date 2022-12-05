@@ -2,6 +2,10 @@
 
 * Monitor network traffic for any suspicious activity, such as large numbers of failed login attempts.
 
+* Identify the IP address of the attacker. This information can also be found in the security logs.
+
+* Use a network monitoring tool to track the source of the attack and the destination of the attempted login attempts.
+
 * Check event logs for failed login attempts and look for patterns, such as specific user accounts or IP addresses being targeted.
 
 * Use security tools, such as a password cracking software, to test the strength of your password policies and identify any weak or commonly used passwords.
