@@ -1,15 +1,17 @@
-`* Monitor network traffic for any suspicious activity, such as large numbers of failed login attempts.`
+* Identify the time and date of the attack. This information can be found in the security logs of the affected systems.
 
-`* Check event logs for failed login attempts and look for patterns, such as specific user accounts or IP addresses being targeted.`
+* Monitor network traffic for any suspicious activity, such as large numbers of failed login attempts.
 
-`* Use security tools, such as a password cracking software, to test the strength of your password policies and identify any weak or commonly used passwords.`
+* Check event logs for failed login attempts and look for patterns, such as specific user accounts or IP addresses being targeted.
 
-`* Implement multi-factor authentication to add an extra layer of security and make it harder for attackers to gain access to your systems.`
+* Use security tools, such as a password cracking software, to test the strength of your password policies and identify any weak or commonly used passwords.
 
-`* Regularly update and patch your systems to prevent vulnerabilities that could be exploited by attackers.`
+* Implement multi-factor authentication to add an extra layer of security and make it harder for attackers to gain access to your systems.
 
-`* Educate users on the importance of strong and unique passwords and encourage them to use password managers to generate and store secure passwords.`
+* Regularly update and patch your systems to prevent vulnerabilities that could be exploited by attackers.
 
-`* Monitor user accounts for any suspicious activity, such as sudden changes in password or access patterns, and take appropriate action if necessary.`
+* Educate users on the importance of strong and unique passwords and encourage them to use password managers to generate and store secure passwords.
 
-`* Work with your security team and IT department to develop and implement a comprehensive security plan to protect against password spray attacks and other forms of cyber threats.`
+* Monitor user accounts for any suspicious activity, such as sudden changes in password or access patterns, and take appropriate action if necessary.
+
+* Work with your security team and IT department to develop and implement a comprehensive security plan to protect against password spray attacks and other forms of cyber threats.
