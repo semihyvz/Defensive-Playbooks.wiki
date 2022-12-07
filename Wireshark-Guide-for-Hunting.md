@@ -1,6 +1,7 @@
 ## Wireshark Guide for Hunting
 
-* Wireshark is a powerful network analysis tool that can be used to hunt for suspicious activity on your network. By capturing and analyzing network traffic, Wireshark can help you identify malicious activity and take action to protect your network. In this guide, we will explore some of the key features and techniques for using Wireshark to hunt for threats on your network.
+Wireshark is a powerful network analysis tool that can be used to hunt for suspicious activity on your network. By capturing and analyzing network traffic, Wireshark can help you identify malicious activity and take action to protect your network. In this guide, we will explore some of the key features and techniques for using Wireshark to hunt for threats on your network.
+
 
 * To get started, you will need to download and install Wireshark on your computer. Once Wireshark is installed, you can open it and select the interface that you want to monitor. Wireshark will begin capturing network traffic and displaying it in the main window.
 
